@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  background: #f5f1eb;
+  color: #2f2924;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 48px 16px;
+}
+
+.card {
+  width: 100%;
+  max-width: 640px;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 36px;
+  box-shadow: 0 20px 60px rgba(58, 45, 34, 0.12);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #9a6b45;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.description {
+  margin: 12px 0 28px;
+  line-height: 1.6;
+  color: #6d6259;
+}
+
+.field {
+  margin-bottom: 22px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #ddd2c8;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-size: 16px;
+  outline: none;
+  font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #b68052;
+  box-shadow: 0 0 0 4px rgba(182, 128, 82, 0.12);
+}
+
+.timeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+  gap: 10px;
+}
+
+.timeButton {
+  border: 1px solid #ddd2c8;
+  background: #fffaf5;
+  border-radius: 14px;
+  padding: 12px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.timeButton:hover {
+  border-color: #b68052;
+}
+
+.timeButton.active {
+  background: #8b5e3c;
+  border-color: #8b5e3c;
+  color: white;
+  font-weight: 700;
+}
+
+.submitButton {
+  width: 100%;
+  border: none;
+  border-radius: 16px;
+  padding: 16px;
+  background: #2f2924;
+  color: white;
+  font-weight: 700;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.submitButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.message {
+  margin-top: 20px;
+  padding: 14px 16px;
+  background: #fff7e8;
+  border: 1px solid #efd8ad;
+  border-radius: 14px;
+  line-height: 1.5;
+}
+
+.smallText {
+  color: #7a6f66;
+  margin: 0;
+}
+
+@media (max-width: 520px) {
+  .card {
+    padding: 24px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+}
